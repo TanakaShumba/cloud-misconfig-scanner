@@ -1,10 +1,17 @@
-# Cloud Misconfig Scanner (Demo)
+# cloud-misconfig-scanner
 
-Purpose: Parses sample cloud config JSON and flags simple misconfigurations (public S3, permissive policies).
+## Purpose
+Detects misconfigurations in cloud environments to enhance security.
 
-Files:
-- scanner_parser.py
-- samples/aws_s3_sample.json
+## Features
+- Key features and functionalities of the project
 
-Usage:
-python3 scanner_parser.py
+## Installation / Usage
+- How to install and run the project
+- Example usage if applicable
+
+## Tech Stack
+- Python, Libraries, Tools used
+
+## Notes
+- Any special notes or warnings
